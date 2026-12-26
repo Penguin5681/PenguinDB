@@ -1,0 +1,15 @@
+.idea/
+cmake-build-*/
+build/
+*.o
+*.a
+*.so
+*.out
+*.exe
+*.db-wal
+*.db-shm
+*.db
+core
+core.*
+.DS_Store
+Thumbs.db
